@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Echo</title>
+    <meta
+      name="description"
+      content="How the Echo journal app stores, sends and protects your data."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site">
+        <a class="brand" href="/">Echo</a>
+        <nav>
+          <a href="/">Home</a>
+          <a href="/privacy">Privacy Policy</a>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Privacy Policy</h1>
+        <p class="meta">Last updated: 29 December 2026</p>
+
+        <p>
+          Echo is an Android journaling app operated by Akhil Parakka
+          (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy explains what the
+          app stores, what leaves your phone, and what we do and do not do
+          with it. Your journal is personal, so we have tried to keep this
+          plain and specific.
+        </p>
+
+        <h2>1. What stays on your phone</h2>
+        <p>
+          Your journal entries, the memory Echo builds from them (the people,
+          places, plans, feelings and facts it finds, with dates), the
+          patterns it finds, your chat history, and your settings are stored
+          in databases on your device. We do not keep a copy of your journal on
+          any server of ours. Provider keys you enter are kept in your
+          device&rsquo;s secure storage. If you uninstall the app or clear its
+          data, this local data is deleted.
+        </p>
+
+        <h2>2. Sign in with Google</h2>
+        <p>
+          When you sign in with Google, Echo receives your name, email address
+          and profile picture URL. These are stored on your device to show your
+          account in the app. Echo sends a Google ID token to the Echo service
+          to prove who you are; it is checked with Google and is not stored.
+        </p>
+
+        <h2>3. What the Echo service stores</h2>
+        <p>
+          To power the AI features without you needing your own account with an
+          AI provider, Echo calls a small service that we run. For each signed
+          in account, this service keeps only:
+        </p>
+        <ul>
+          <li>
+            a salted one-way hash of your account identifier (not your email
+            address);
+          </li>
+          <li>a hash of your device and of your session token;</li>
+          <li>
+            daily usage counts (number of requests and tokens), used to apply
+            fair-use limits and to prevent abuse.
+          </li>
+        </ul>
+        <p>
+          Usage counts are deleted after 90 days. Sessions expire after 30
+          days of inactivity. The service does not store your journal text,
+          chat text or summaries, and its logs record only status and error
+          types, never message text.
+        </p>
+
+        <h2>4. AI processing: what is sent, and to whom</h2>
+        <p>
+          To build your memory, find patterns and answer your questions, Echo
+          sends the relevant text to a large language model. This is the main
+          thing that leaves your phone:
+        </p>
+        <ul>
+          <li>
+            <strong>Using Echo&rsquo;s built-in service (default):</strong> the
+            text goes from your phone to the Echo service, which forwards it
+            to a third-party AI model provider to generate a response, and
+            returns the result. We do not store the text. The provider handles
+            it under its own terms and privacy policy.
+          </li>
+          <li>
+            <strong>Using your own provider key (optional):</strong> the text
+            goes directly from your phone to the provider you chose (for
+            example OpenAI, Anthropic, Google or a server you run), under that
+            provider&rsquo;s terms. It does not pass through the Echo service.
+          </li>
+        </ul>
+        <p>
+          Only the text needed for a request is sent: for example the entry
+          being processed, or your chat message together with the entries
+          Echo retrieved to answer it. Echo does not sell your data and does
+          not use it for advertising. We do not use your journal to train AI
+          models.
+        </p>
+
+        <h2>5. Optional: Gmail</h2>
+        <p>
+          Gmail is off until you connect it in Settings. If you connect it,
+          Echo requests one Google permission, <code>gmail.readonly</code>
+          (read-only access to your mail). Echo uses it only to let the
+          assistant look up emails when you ask it to in chat; it never sends,
+          deletes, labels or changes mail. Your Google access token is kept in
+          your device&rsquo;s secure storage. When the assistant reads an
+          email to answer you, the relevant email text is sent to the AI
+          model provider, as in section 4, to write the answer, and can appear
+          in that chat&rsquo;s history on your device. Email content is not
+          added to your journal or used for any other purpose, and we do not
+          store it on our servers.
+        </p>
+        <p>
+          Echo&rsquo;s use and transfer to any other app of information
+          received from Google APIs will adhere to the
+          <a
+            href="https://developers.google.com/terms/api-services-user-data-policy"
+            >Google API Services User Data Policy</a
+          >, including the Limited Use requirements. Gmail data is not used
+          for advertising, is not sold, and is not read by humans except where
+          you ask for support and give permission, where needed for security
+          or abuse investigation, or where required by law.
+        </p>
+        <p>
+          You can disconnect Gmail in Settings, and revoke Echo&rsquo;s access
+          at any time at
+          <a href="https://myaccount.google.com/permissions"
+            >myaccount.google.com/permissions</a
+          >.
+        </p>
+
+        <h2>6. Voice dictation</h2>
+        <p>
+          Dictation uses your phone&rsquo;s on-device speech recognition only.
+          Echo does not start dictation if on-device recognition is not
+          available, so your voice is not sent to a cloud speech service by
+          Echo.
+        </p>
+
+        <h2>7. On-device models</h2>
+        <p>
+          Echo downloads small search and ranking models to your phone from
+          Hugging Face the first time you use it. This download does not
+          include any of your data.
+        </p>
+
+        <h2>8. Crash reports</h2>
+        <p>
+          Echo does not use advertising or analytics tools. Where crash
+          reporting is turned on in a build, it sends only error information
+          with message text scrubbed and no journal content, and does not
+          collect device identifiers for tracking.
+        </p>
+
+        <h2>9. Your choices and deleting your data</h2>
+        <ul>
+          <li>
+            Edit or delete any journal entry in the app. Deleting an entry
+            removes it from your journal and from Echo&rsquo;s memory of you
+            on your device.
+          </li>
+          <li>Disconnect Gmail or sign out in Settings.</li>
+          <li>
+            Uninstall the app, or clear its storage in Android settings, to
+            delete everything stored on your device.
+          </li>
+          <li>
+            To have the usage records held by the Echo service deleted, email
+            us at the address below.
+          </li>
+        </ul>
+
+        <h2>10. Security</h2>
+        <p>
+          Connections to the Echo service and to hosted AI providers use
+          HTTPS. You can lock the app with your device biometrics or a PIN. No system is
+          perfectly secure, and the safety of your device matters: anyone who
+          can unlock your phone can open the app unless you set the app lock.
+        </p>
+
+        <h2>11. Children</h2>
+        <p>
+          Echo is not directed at children under 13, and we do not knowingly
+          collect their information.
+        </p>
+
+        <h2>12. Changes</h2>
+        <p>
+          If we change this policy we will update the date above. If a change
+          affects how your data is handled, we will tell you in the app.
+        </p>
+
+        <h2>13. Contact</h2>
+        <p>
+          Questions or data requests:
+          <a href="mailto:p.akhilbull@gmail.com">p.akhilbull@gmail.com</a>
+        </p>
+      </main>
+
+      <footer class="site">
+        <p>
+          &copy; 2026 Akhil Parakka &middot;
+          <a href="/">Home</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
